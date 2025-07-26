@@ -4,6 +4,8 @@ channels:
 dependencies:
   - python>=3.11
   - pip
+  - ipykernel
+  - jupyter
   - pip:
       - qiskit>=1.0.2
       - qutip>=5.0
